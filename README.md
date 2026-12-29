@@ -10,6 +10,8 @@
 
 A 和 B 每秒都有 120 个不同的运动位置。B 把每行连续点亮的理想时长从约 8.33 毫秒缩短到 4.17 毫秒，奇偶行的点亮时间也错开了 4.17 毫秒。观察时请把清晰度、流畅度和闪烁分开判断。
 
+[屏保单片](#屏保单片下载)　[实拍单片](#实拍单片下载)　[分包下载与播放](#分包下载与播放)
+
 ## 屏保单片下载
 
 点击表格中的文件大小即可下载单个 MP4。每段 5 秒。也可[下载四组合集，约 88 MB](../../releases/download/v003/Screensavers-v003.zip)。
@@ -21,7 +23,23 @@ A 和 B 每秒都有 120 个不同的运动位置。B 把每行连续点亮的�
 | 环形公转 Orbit | [10.6 MB](../../releases/download/v003/Orbit_A_120_v003.mp4) | [14.2 MB](../../releases/download/v003/Orbit_B_240_v003.mp4) | [15.6 MB](../../releases/download/v003/Orbit_AB_240_v003.mp4) |
 | 重力弹跳 Gravity | [9.1 MB](../../releases/download/v003/Gravity_A_120_v003.mp4) | [11.8 MB](../../releases/download/v003/Gravity_B_240_v003.mp4) | [13.4 MB](../../releases/download/v003/Gravity_AB_240_v003.mp4) |
 
-[查看单片 SHA-256 校验值](./Screensavers-v003.sha256)
+[查看屏保单片 SHA-256 校验值](./Screensavers-v003.sha256)
+
+## 实拍单片下载
+
+每行是同一镜头的两个版本。点击文件大小可直接下载原画质 MP4，双片 ZIP 另含播放列表、说明和 Excel 记录表。
+
+| 场景 | A 完整帧 · 120 fps | B 亮度补偿拆行 · 240 fps | 双片 ZIP |
+| --- | ---: | ---: | ---: |
+| 赛马近景 Jockey | [289.5 MB](../../releases/download/v003/Jockey_A_120_v003.mp4) | [453.0 MB](../../releases/download/v003/Jockey_B_240_v003.mp4) | [725.7 MB](../../releases/download/v003/Jockey-v003.zip) |
+| 赛马出闸 ReadySetGo | [342.5 MB](../../releases/download/v003/ReadySetGo_A_120_v003.mp4) | [572.1 MB](../../releases/download/v003/ReadySetGo_B_240_v003.mp4) | [889.9 MB](../../releases/download/v003/ReadySetGo-v003.zip) |
+| 快艇近景 YachtRide | [282.1 MB](../../releases/download/v003/YachtRide_A_120_v003.mp4) | [422.7 MB](../../releases/download/v003/YachtRide_B_240_v003.mp4) | [693.8 MB](../../releases/download/v003/YachtRide-v003.zip) |
+| 海峡远景 Bosphorus | [276.5 MB](../../releases/download/v003/Bosphorus_A_120_v003.mp4) | [413.0 MB](../../releases/download/v003/Bosphorus_B_240_v003.mp4) | [677.6 MB](../../releases/download/v003/Bosphorus-v003.zip) |
+| 花间蜜蜂 HoneyBee | [280.5 MB](../../releases/download/v003/HoneyBee_A_120_v003.mp4) | [443.9 MB](../../releases/download/v003/HoneyBee_B_240_v003.mp4) | [706.6 MB](../../releases/download/v003/HoneyBee-v003.zip) |
+
+[查看实拍单片 SHA-256 校验值](./Footage-v003.sha256)
+
+实拍素材 © Digiturk，来自 [UVG 数据集](https://tie-ultravideo.rd.tuni.fi/dataset.html)，仅限 [CC BY-NC 3.0 非商业用途](https://creativecommons.org/licenses/by-nc/3.0/)。
 
 单片循环播放示例。将命令末尾的文件名替换为下载的 MP4 文件名。
 
