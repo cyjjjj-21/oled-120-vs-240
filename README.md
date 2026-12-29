@@ -10,7 +10,26 @@
 
 A 和 B 每秒都有 120 个不同的运动位置。B 把每行连续点亮的理想时长从约 8.33 毫秒缩短到 4.17 毫秒，奇偶行的点亮时间也错开了 4.17 毫秒。观察时请把清晰度、流畅度和闪烁分开判断。
 
-## 下载与播放
+## 屏保单片下载
+
+点击表格中的文件大小即可下载单个 MP4。每段 5 秒。也可[下载四组合集，约 88 MB](../../releases/download/v003/Screensavers-v003.zip)。
+
+| 场景 | A 完整帧 · 120 fps | B 亮度补偿拆行 · 240 fps | AB 左右同屏 · 240 fps |
+| --- | ---: | ---: | ---: |
+| 方框弹球 Bounce | [6.5 MB](../../releases/download/v003/Bounce_A_120_v003.mp4) | [9.8 MB](../../releases/download/v003/Bounce_B_240_v003.mp4) | [12.1 MB](../../releases/download/v003/Bounce_AB_240_v003.mp4) |
+| 三球横移 Cruise | [10.6 MB](../../releases/download/v003/Cruise_A_120_v003.mp4) | [17.2 MB](../../releases/download/v003/Cruise_B_240_v003.mp4) | [16.9 MB](../../releases/download/v003/Cruise_AB_240_v003.mp4) |
+| 环形公转 Orbit | [10.6 MB](../../releases/download/v003/Orbit_A_120_v003.mp4) | [14.2 MB](../../releases/download/v003/Orbit_B_240_v003.mp4) | [15.6 MB](../../releases/download/v003/Orbit_AB_240_v003.mp4) |
+| 重力弹跳 Gravity | [9.1 MB](../../releases/download/v003/Gravity_A_120_v003.mp4) | [11.8 MB](../../releases/download/v003/Gravity_B_240_v003.mp4) | [13.4 MB](../../releases/download/v003/Gravity_AB_240_v003.mp4) |
+
+[查看单片 SHA-256 校验值](./Screensavers-v003.sha256)
+
+单片循环播放示例。将命令末尾的文件名替换为下载的 MP4 文件名。
+
+```sh
+mpv --no-config --fs --video-unscaled=yes --video-sync=display-resample --interpolation=no --hwdec=no --loop-file=inf Bounce_AB_240_v003.mp4
+```
+
+## 分包下载与播放
 
 [下载全套视频分包](../../releases/tag/v003)　[下载 Excel 观察指南和个人记录表](./OLED-observation-v003.xlsx)　[查看 SHA-256 校验值](./SHA256SUMS)
 
@@ -27,8 +46,6 @@ mpv --no-config --fs --video-unscaled=yes --video-sync=display-resample --interp
 ## 九组观察表
 
 ### 屏保动画
-
-[下载四组屏保动画，约 88 MB](../../releases/download/v003/Screensavers-v003.zip)
 
 | 场景 | 第一遍看哪里 | 重播时怎么比较 | 关注的细节 |
 | --- | --- | --- | --- |
